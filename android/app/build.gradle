@@ -4,7 +4,7 @@ android {
     namespace = "com.jarvis.assistant"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.jarvis.assistant"
+        applicationId "com.jarvis.assistant.test"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
